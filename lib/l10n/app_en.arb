@@ -1,0 +1,15 @@
+{
+  "language":"Language",
+  "arabic":"Arabic",
+  "english":"English",
+  "theme":"Theme",
+  "dark":"Dark",
+  "light":"Light",
+  "home":"Home",
+  "newsApp": "News App",
+  "viewAll": "View All",
+  "goodMorning": "Good Morning\nHere is Some News For You",
+  "goToHome": "Go To Home",
+  "search_hint": "Search for news...",
+  "no_results": "No results found"
+}
